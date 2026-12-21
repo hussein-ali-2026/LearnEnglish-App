@@ -1,3 +1,4 @@
+
 // متغيرات المنصة الرئيسية
 let currentLevel = "A1";
 let filteredWords = [];
@@ -105,9 +106,9 @@ function displayWord() {
                 🔊
             </button>
         </div>
-      
+     
         <p style="font-size: 1.3rem; color: #2d3436; font-weight: bold; margin-bottom: 12px;">${currentData.translation}</p>
-      
+     
         <div style="background: #e3f2fd; padding: 12px 16px; border-radius: 14px; display: inline-block; width: 100%;">
             <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 6px;">
                 <p style="font-size: 0.95rem; color: #0984e3; font-weight: bold; margin: 0; direction: ltr;">مثال: ${currentData.example}</p>
@@ -123,7 +124,7 @@ function displayWord() {
             <div style="display: flex; gap: 8px; justify-content: center; align-items: center;">
                 <input type="text" id="practice-input" placeholder="اكتب هنا..."
                     style="font-size: 1.1rem; text-align: center; padding: 8px 12px; border: 2px solid #cbd5e1; border-radius: 10px; width: 65%; outline: none; color: #2d3436;" autocomplete="off">
-               
+              
                 <button id="check-spelling-btn" style="background: #0984e3; color: white; border: none; border-radius: 10px; padding: 9px 14px; font-size: 0.9rem; cursor: pointer; font-weight: bold;">تحقق</button>
             </div>
             <p id="spelling-feedback" style="font-size: 0.85rem; font-weight: bold; margin-top: 6px; height: 18px;"></p>
@@ -171,6 +172,9 @@ function nextWord() {
     }
     displayWord();
 }
+//ربط زر الكلمة التالية من الجافا سكريبت     
+document.getElementById("next-btn").addEventListener("click", nextWord);
+
 
 // الانتقال للكلمة السابقة
 function prevWord() {
